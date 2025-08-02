@@ -1,0 +1,15 @@
+
+    {% extends 'main.html' %}
+
+
+    {% block content %} 
+
+    {% for artical in articles %}
+        <div class="title">
+        <h3> <a href="{% url 'details' artical.id %}">{{artical.title}}</a> </h3>
+        </div>
+    
+    {% endfor %}
+
+    {% endblock content %}
+    
